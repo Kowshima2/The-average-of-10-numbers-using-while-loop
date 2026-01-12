@@ -1,0 +1,1 @@
+# The-average-of-10-numbers-using-while-loop
